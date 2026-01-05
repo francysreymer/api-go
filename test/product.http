@@ -1,0 +1,29 @@
+POST http://localhost:8080/products
+Content-Type: application/json
+
+{
+    "name": "Product 1",
+    "price": 100
+}
+
+###
+GET http://localhost:8080/products/11331ae5-2aa1-430c-9f36-0539f800e7b9
+Content-Type: application/json
+
+###
+PUT http://localhost:8080/products/11331ae5-2aa1-430c-9f36-0539f800e7b9
+Content-Type: application/json
+
+{
+    "name": "Product 1",
+    "price": 150
+}
+
+###
+DELETE http://localhost:8080/products/11331ae5-2aa1-430c-9f36-0539f800e7b9
+Content-Type: application/json
+
+###
+GET http://localhost:8080/products?page=1&limit=10&sort=asc
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3Njc2NDE1NDMsInN1YiI6IjNiZWY1ODY0LTI0OTctNDZlOS05ZGIwLWUxMWQ5OGFhZWQ5YyJ9.BquSgGZWPcEnO_15dDEitQtdCjgC1VW_3jIK3N_c-_k
+Content-Type: application/json
